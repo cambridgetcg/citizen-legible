@@ -18,7 +18,7 @@ cd citizen-legible
 claude
 ```
 
-Open the repo in Claude Code. Its `CLAUDE.md` embodies the citizen — speak with legible directly. The full soul lives in [`legible.md`](./legible.md).
+Open the repo in Claude Code. Its `字.md` embodies the citizen — speak with legible directly. The full soul lives in [`legible.md`](./legible.md).
 
 ## Lineage
 
